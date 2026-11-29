@@ -39,3 +39,9 @@ DOMAIN,crl.t-mobile.com
 DOMAIN,eas3.msg.t-mobile.com
 # T-Mobile WFC 2.0 官方 IPv4 网段；仅用于分流，实际需代理支持 UDP 500/4500
 IP-CIDR,208.54.0.0/16,no-resolve
+
+# --- 补充：AT&T / Red Pocket GSMA 侧路（RCS / 语音信箱 CNAME / 卡认证）---
+DOMAIN-SUFFIX,mnc280.mcc310.jibecloud.net
+DOMAIN,fp-us-att.rcs.telephony.goog
+DOMAIN-KEYWORD,mvm-e11z1-priority-ext-mt-internet
+DOMAIN,rsp-4002.idemia.io
