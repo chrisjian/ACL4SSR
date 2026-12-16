@@ -135,6 +135,10 @@ proxy-groups:
     type: select
     proxies: [🇺🇸 美国家宽, 🇺🇲 美国节点, 🚀 手动切换, DIRECT]
 
+  - name: 🇭🇰 香港券商
+    type: select
+    proxies: [🇭🇰 香港节点, 🇭🇰 香港家宽, 🇸🇬 狮城节点, 🚀 手动切换, DIRECT]
+
   - name: 📹 油管视频
     type: select
     proxies: [🚀 节点选择, ♻️ 自动选择, 🇸🇬 狮城节点, 🇭🇰 香港节点, 🇨🇳 台湾节点, 🇯🇵 日本节点, 🇺🇲 美国节点, 🇰🇷 韩国节点, 🇲🇴 澳门节点, 🌐 家宽节点, 🛬 低价节点, 🇭🇰 低价香港, 🇨🇳 低价台湾, 🇺🇲 低价美国, 🇯🇵 低价日本, 🇸🇬 低价狮城, 🚀 手动切换, DIRECT]
@@ -399,6 +403,7 @@ rule-providers:
   China / Domain: {<<: *domain, url: "https://gh-proxy.com/github.com/metacubex/meta-rules-dat/raw/refs/heads/meta/geo/geosite/cn.mrs"}
   China / IP: {<<: *ip, url: "https://gh-proxy.com/github.com/metacubex/meta-rules-dat/raw/refs/heads/meta/geo/geoip/cn.mrs"}
   AmericanCard: {<<: *class, url: "https://gh-proxy.com/raw.githubusercontent.com/chrisjian/ACL4SSR/master/Clash/AmericanCard.list"}
+  HKBroker: {<<: *class, url: "https://gh-proxy.com/raw.githubusercontent.com/chrisjian/ACL4SSR/master/Clash/HKBroker.list"}
   CustomDirect: {<<: *class, url: "https://gh-proxy.com/raw.githubusercontent.com/chrisjian/ACL4SSR/refs/heads/master/Clash/CustomDirect.list"}
   GooglePlay: {<<: *class, url: "https://gh-proxy.com/raw.githubusercontent.com/chrisjian/ACL4SSR/master/Clash/GooglePlay.list"}
   Lan: {<<: *class, url: "https://gh-proxy.com/raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list"}
@@ -464,6 +469,7 @@ rule-providers:
 # ========================
 rules:
   - RULE-SET,AmericanCard,💲 美卡
+  - RULE-SET,HKBroker,🇭🇰 香港券商
   - RULE-SET,CustomDirect,🎯 全球直连
   - RULE-SET,GooglePlay,🎮 GooglePlay
   - GEOSITE,GOOGLE-PLAY@CN,🎮 GooglePlay
