@@ -150,15 +150,50 @@ DOMAIN-SUFFIX,fotechwealth.com
 DOMAIN-SUFFIX,fosunhani.hk
 DOMAIN-SUFFIX,mfosunhani.com
 
-# 本地零售行
-DOMAIN-SUFFIX,bsgroup.com.hk
+# 华泰香港 / 华泰国际 / 涨乐全球通（不含内地 htsec.com / 涨乐财富通）
+DOMAIN-SUFFIX,htsc.com.hk
+
+# 辉立证券 / POEMS / Phillip HK / Phillip Pro
 DOMAIN-SUFFIX,phillip.com.hk
 DOMAIN-SUFFIX,poems.com.hk
+DOMAIN-SUFFIX,phillip.com.sg
+DOMAIN-SUFFIX,poems.com.sg
+DOMAIN-SUFFIX,phillipcapital.com
+
+# 耀才证券 / 宝宝 APP / 豆豆 APP
+DOMAIN-SUFFIX,bsgroup.com.hk
+DOMAIN-SUFFIX,bsgbsg.com
+
+# 艾德证券 / Eddid ONE / 艾德一站通
 DOMAIN-SUFFIX,eddid.com
 DOMAIN-SUFFIX,eddid.com.hk
+DOMAIN-SUFFIX,eddidsfl.com
+DOMAIN-SUFFIX,eddidsec.com
+DOMAIN-SUFFIX,eddidapp.com
+
+# 致富证券 / 致富通
 DOMAIN-SUFFIX,chiefgroup.com.hk
+
+# 时富证券
 DOMAIN-SUFFIX,cash.com.hk
 DOMAIN-SUFFIX,cfsg.com.hk
+
+# 尊嘉金融
+DOMAIN-SUFFIX,zvsthk.com
+DOMAIN-SUFFIX,zvstapp.com
+DOMAIN-SUFFIX,investassistant.com
+
+# 方德证券 / 方德金控
+DOMAIN-SUFFIX,forthright.com.hk
+DOMAIN-SUFFIX,forthright-sec.com
+
+# 卓锐证券
+DOMAIN-SUFFIX,zr.hk
+DOMAIN-SUFFIX,zr.com
+DOMAIN-SUFFIX,zr66.com
+
+# 国信证券（香港）（不含内地 guosen.com.cn）
+DOMAIN-SUFFIX,guosen.com.hk
 
 # 中资在港子公司
 DOMAIN-SUFFIX,htisec.com
@@ -166,7 +201,6 @@ DOMAIN-SUFFIX,gtjai.com
 DOMAIN-SUFFIX,bocigroup.com
 DOMAIN-SUFFIX,cmbcinternational.com
 DOMAIN-SUFFIX,citics.com.hk
-DOMAIN-SUFFIX,htsc.com.hk
 DOMAIN-SUFFIX,gfgroup.com.hk
 DOMAIN-SUFFIX,cicc.com
 DOMAIN-SUFFIX,bocomgroup.com
