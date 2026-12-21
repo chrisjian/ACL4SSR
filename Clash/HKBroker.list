@@ -1,6 +1,6 @@
 # 香港持牌券商（互联网券商 + 主流本地行）
-# Shadowrocket RULE-SET 与 Mihomo/Clash classical 规则集通用；统一交由 🇭🇰 香港券商 策略组，默认香港节点
-# 只匹配券商自有域名，不使用 DOMAIN-KEYWORD、共享 CDN/分析 SDK（AppsFlyer、qcloud IM、TradingView）或不稳定 IP 段
+# Shadowrocket RULE-SET 与 Mihomo/Clash classical 规则集通用；统一交由 🇭🇰 香港券商 策略组（首选香港家宽）
+# 不使用 DOMAIN-KEYWORD 或泛用共享 CDN/分析 SDK；额外纳入券商硬编码 IP-CIDR（源自 forecho/broker-rules）与富途内置腾讯 IM 精确域名（shortconn*.im.qcloud.com、loginv6.im.qcloud.com），防止经 GEOIP,CN -> DIRECT 漏连内地 IP
 # 嘉信 / IBKR / 微牛国际站已在 AmericanCard.list，此处只补香港主体
 
 # 富途 / Futubull / moomoo
@@ -52,6 +52,19 @@ DOMAIN-SUFFIX,moomoocn.com
 DOMAIN-SUFFIX,moomoobull.com
 DOMAIN-SUFFIX,moomooequity.com
 DOMAIN-SUFFIX,moomootrustee.com
+DOMAIN-SUFFIX,futunn.cn
+DOMAIN-SUFFIX,futusign.com
+DOMAIN-SUFFIX,futuweb.com
+DOMAIN-SUFFIX,futures.hk
+DOMAIN-SUFFIX,moomoo.sg
+DOMAIN-SUFFIX,moomoo.jp
+DOMAIN-SUFFIX,moomoo.au
+DOMAIN-SUFFIX,moomoo.my
+DOMAIN-SUFFIX,qtlcdn.com
+# 富途内置腾讯 IM 精确域名（防经 GEOIP,CN -> DIRECT 漏连内地 IP）
+DOMAIN-SUFFIX,shortconn.im.qcloud.com
+DOMAIN,shortconnv6.im.qcloud.com
+DOMAIN,loginv6.im.qcloud.com
 
 # 老虎证券 / Tiger Brokers / Tiger Trade
 DOMAIN-SUFFIX,itiger.com
@@ -95,6 +108,9 @@ DOMAIN-SUFFIX,xiaohu8.com
 DOMAIN-SUFFIX,zhijianfengyi.cn
 DOMAIN-SUFFIX,zhijianfengyi.com
 DOMAIN-SUFFIX,tradeup.com
+DOMAIN-SUFFIX,play-analytics.com
+DOMAIN-SUFFIX,tbdesk.com
+DOMAIN-SUFFIX,tigertcp.cn
 
 # 长桥 / Longbridge / LongPort
 DOMAIN-SUFFIX,lbctrl.com
@@ -108,6 +124,7 @@ DOMAIN-SUFFIX,longbridge.com
 DOMAIN-SUFFIX,longbridge.dev
 DOMAIN-SUFFIX,longbridge.global
 DOMAIN-SUFFIX,longbridge.hk
+DOMAIN-SUFFIX,longbridge.jp
 DOMAIN-SUFFIX,longbridge.sg
 DOMAIN-SUFFIX,longbridge.xyz
 DOMAIN-SUFFIX,longbridge-inc.com
@@ -121,6 +138,7 @@ DOMAIN-SUFFIX,longportwhale.com
 
 # 华盛证券 / 华盛通 / Valuable Capital
 DOMAIN-SUFFIX,vbkr.com
+DOMAIN-SUFFIX,vbkrhk.com
 DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,valuable.com.hk
 
@@ -130,8 +148,11 @@ DOMAIN-SUFFIX,usmart66.com
 DOMAIN-SUFFIX,usmart8.com
 DOMAIN-SUFFIX,usmart-app.com
 DOMAIN-SUFFIX,usmart.sg
+DOMAIN-SUFFIX,usmartsg.com
+DOMAIN-SUFFIX,usmarthk.com
 DOMAIN-SUFFIX,usmartglobal.com
 DOMAIN-SUFFIX,usmartsecurities.com
+DOMAIN-SUFFIX,yxzq.com
 
 # 雪盈 / Snowball X
 DOMAIN-SUFFIX,snowball-x.com
@@ -142,6 +163,8 @@ DOMAIN-SUFFIX,snbsecurities.com
 # 微牛香港（国际站 webull.com 在 AmericanCard）
 DOMAIN-SUFFIX,webull.hk
 DOMAIN-SUFFIX,webull.com.hk
+DOMAIN-SUFFIX,webullfintech.com
+DOMAIN-SUFFIX,webullbroker.com
 
 # 复星财富
 DOMAIN-SUFFIX,fosunwealth.hk
@@ -150,8 +173,15 @@ DOMAIN-SUFFIX,fotechwealth.com
 DOMAIN-SUFFIX,fosunhani.hk
 DOMAIN-SUFFIX,mfosunhani.com
 
-# 华泰香港 / 华泰国际 / 涨乐全球通（不含内地 htsec.com / 涨乐财富通）
+# 华泰香港 / 华泰国际 / 涨乐全球通（不含内地 apex zhangle.com / htsec.com / 涨乐财富通）
 DOMAIN-SUFFIX,htsc.com.hk
+DOMAIN-SUFFIX,htfc.com.hk
+DOMAIN-SUFFIX,htsc-us.com
+DOMAIN-SUFFIX,zhangleglobal.com
+DOMAIN-SUFFIX,zlqqt.com
+DOMAIN,c.zhangle.com
+DOMAIN,d.zhangle.com
+DOMAIN,im.zhangle.com
 
 # 辉立证券 / POEMS / Phillip HK / Phillip Pro
 DOMAIN-SUFFIX,phillip.com.hk
@@ -165,7 +195,6 @@ DOMAIN-SUFFIX,bsgroup.com.hk
 DOMAIN-SUFFIX,bsgbsg.com
 
 # 艾德证券 / Eddid ONE / 艾德一站通
-DOMAIN-SUFFIX,eddid.com
 DOMAIN-SUFFIX,eddid.com.hk
 DOMAIN-SUFFIX,eddidsfl.com
 DOMAIN-SUFFIX,eddidsec.com
@@ -179,7 +208,6 @@ DOMAIN-SUFFIX,cash.com.hk
 DOMAIN-SUFFIX,cfsg.com.hk
 
 # 尊嘉金融
-DOMAIN-SUFFIX,zvsthk.com
 DOMAIN-SUFFIX,zvstapp.com
 DOMAIN-SUFFIX,investassistant.com
 
@@ -190,7 +218,6 @@ DOMAIN-SUFFIX,forthright-sec.com
 # 卓锐证券
 DOMAIN-SUFFIX,zr.hk
 DOMAIN-SUFFIX,zr.com
-DOMAIN-SUFFIX,zr66.com
 
 # 国信证券（香港）（不含内地 guosen.com.cn）
 DOMAIN-SUFFIX,guosen.com.hk
@@ -210,3 +237,68 @@ DOMAIN-SUFFIX,kingston.com.hk
 DOMAIN-SUFFIX,firstshanghai.com
 DOMAIN-SUFFIX,southchinagroup.com
 DOMAIN-SUFFIX,zts.com.hk
+
+# 券商硬编码 IP 段（源自 forecho/broker-rules _ip.conf，防止直连大陆/非港 IP 绕过域名规则）
+IP-CIDR,119.28.37.0/24,no-resolve
+IP-CIDR,43.153.233.0/24,no-resolve
+IP-CIDR,124.156.233.0/24,no-resolve
+IP-CIDR,43.153.191.0/24,no-resolve
+IP-CIDR,101.32.198.0/24,no-resolve
+IP-CIDR,47.243.118.180/32,no-resolve
+IP-CIDR,47.243.107.98/32,no-resolve
+IP-CIDR,8.218.30.161/32,no-resolve
+IP-CIDR,18.166.204.203/32,no-resolve
+IP-CIDR,18.162.38.24/32,no-resolve
+IP-CIDR,18.163.254.94/32,no-resolve
+IP-CIDR,47.57.180.81/32,no-resolve
+IP-CIDR,34.226.76.162/32,no-resolve
+IP-CIDR,54.172.233.156/32,no-resolve
+IP-CIDR,43.152.182.46/32,no-resolve
+IP-CIDR,119.28.218.0/23,no-resolve
+IP-CIDR,1.14.242.0/23,no-resolve
+IP-CIDR,14.152.91.0/24,no-resolve
+IP-CIDR,38.65.217.0/24,no-resolve
+IP-CIDR,42.193.128.0/24,no-resolve
+IP-CIDR,43.130.30.0/24,no-resolve
+IP-CIDR,43.130.170.0/24,no-resolve
+IP-CIDR,43.132.107.0/24,no-resolve
+IP-CIDR,43.135.64.0/24,no-resolve
+IP-CIDR,43.135.82.0/24,no-resolve
+IP-CIDR,43.142.232.0/24,no-resolve
+IP-CIDR,43.145.30.0/24,no-resolve
+IP-CIDR,43.160.156.0/24,no-resolve
+IP-CIDR,49.51.78.0/23,no-resolve
+IP-CIDR,49.234.241.0/24,no-resolve
+IP-CIDR,106.55.66.0/23,no-resolve
+IP-CIDR,111.230.119.0/24,no-resolve
+IP-CIDR,111.230.214.0/24,no-resolve
+IP-CIDR,119.28.141.0/24,no-resolve
+IP-CIDR,119.28.183.0/24,no-resolve
+IP-CIDR,119.29.48.0/23,no-resolve
+IP-CIDR,119.91.244.0/23,no-resolve
+IP-CIDR,119.147.110.0/24,no-resolve
+IP-CIDR,121.5.97.0/24,no-resolve
+IP-CIDR,124.156.124.0/24,no-resolve
+IP-CIDR,124.156.234.0/24,no-resolve
+IP-CIDR,129.226.79.0/24,no-resolve
+IP-CIDR,129.226.111.0/24,no-resolve
+IP-CIDR,162.14.10.0/24,no-resolve
+IP-CIDR,170.106.48.0/23,no-resolve
+IP-CIDR,170.106.62.0/24,no-resolve
+IP-CIDR,183.60.225.0/24,no-resolve
+IP-CIDR,193.112.84.0/24,no-resolve
+IP-CIDR,193.112.234.0/24,no-resolve
+IP-CIDR,43.134.158.106/32,no-resolve
+IP-CIDR,43.132.138.6/32,no-resolve
+IP-CIDR,119.28.201.30/32,no-resolve
+IP-CIDR,49.51.77.113/32,no-resolve
+IP-CIDR,43.153.234.107/32,no-resolve
+IP-CIDR,43.153.249.33/32,no-resolve
+IP-CIDR,43.163.17.229/32,no-resolve
+IP-CIDR,170.106.201.0/24,no-resolve
+IP-CIDR,175.178.207.0/24,no-resolve
+IP-CIDR,42.194.152.0/24,no-resolve
+IP-CIDR,43.132.106.6/32,no-resolve
+IP-CIDR,43.132.106.8/32,no-resolve
+IP-CIDR,43.132.138.67/32,no-resolve
+IP-CIDR,1.15.158.0/24,no-resolve
